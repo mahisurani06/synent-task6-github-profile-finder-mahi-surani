@@ -2,10 +2,6 @@
 
 A modern, responsive web app that fetches and displays real GitHub user profiles using the **GitHub REST API** and the **JavaScript Fetch API**. Built with plain **HTML, CSS, and JavaScript** — no frameworks or libraries required.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-
 ---
 
 ## ✨ Features
@@ -47,32 +43,6 @@ github-profile-finder/
 └── README.md        # Project documentation
 ```
 
----
-
-## 🚀 Getting Started
-
-### 1. Clone or download the project
-
-```bash
-git clone https://github.com/<your-username>/github-profile-finder.git
-cd github-profile-finder
-```
-
-### 2. Open it in VS Code
-
-```bash
-code .
-```
-
-### 3. Run it
-
-You don't need a server or build tools — this is plain HTML/CSS/JS.
-
-- **Easiest:** Right-click `index.html` → **"Open with Live Server"** (requires the [Live Server VS Code extension](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer))
-- **Alternative:** Simply double-click `index.html` to open it in your browser
-
----
-
 ## 🧠 How It Works
 
 1. The user types a GitHub username and clicks **Run**.
@@ -87,6 +57,12 @@ You don't need a server or build tools — this is plain HTML/CSS/JS.
 
 ---
 
+## Project Outcome
+
+Successfully integrated a public API into a web application and gained hands-on experience with asynchronous JavaScript, Fetch API, and dynamic content rendering.
+
+
+
 ## 🔮 Possible Future Improvements
 
 - Display the user's top public repositories
@@ -97,14 +73,8 @@ You don't need a server or build tools — this is plain HTML/CSS/JS.
 ---
 
 ## 👤 Author
+Mahi Surani
 
-**Mahi Surani** — Aspiring Web Developer & Cybersecurity Enthusiast
+GitHub: https://github.com/mahisurani06
 
-- GitHub: [your-github-link]
-- LinkedIn: [your-linkedin-link]
-
----
-
-## 📄 License
-
-This project is open source and available for learning and personal use.
+LinkedIn: https://www.linkedin.com/in/mahi-surani-9bab5333b/
