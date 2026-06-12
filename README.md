@@ -57,6 +57,20 @@ github-profile-finder/
 
 ---
 
+## Screenshots
+
+### Search Interface
+
+![Search Interface](screenshort/search.png)
+
+### Profile Result
+
+![Profile Result](screenshort/result.png)
+
+### Error Handling
+
+![Error Handling](screenshort/error.png)
+
 ## Project Outcome
 
 Successfully integrated a public API into a web application and gained hands-on experience with asynchronous JavaScript, Fetch API, and dynamic content rendering.
